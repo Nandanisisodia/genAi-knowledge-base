@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+dist/
+
+# Data (uploaded PDFs aur FAISS index - ye personal/large hote hain)
+backend/data/
+
+# OS files
+.DS_Store
+Thumbs.db
